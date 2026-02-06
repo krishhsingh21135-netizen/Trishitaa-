@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Trishita 💗</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #e75480;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #e75480;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d6456d;
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="page1">
+<h1>Hey Trishita 🤭💗</h1>
+<p>
+Trishita, I don’t know when exactly you walked into my life, but since you did, everything feels a little more beautiful. Every reel we’ve exchanged, every small conversation we’ve shared holds a special place for me. Talking to you has this strange magic that leaves me smiling and even blushing without realizing it. It feels rare to find someone who matches your vibe so effortlessly, especially when even our favourite songs are the same, Channa Mereya and Kabira. Somewhere along the way, you became more than just a friend to me, and I’d really love for you to be my girlfriend. But no matter what your answer is, I truly hope this cute and genuine friendship never ends, because having you in my life already means a lot to me.
+</p>
+<button onclick="nextPage('page1','page2')">Continue 🤭</button>
+</div>
+
+<div class="card hidden" id="page2">
+<h1>Just a few cute questions 💗</h1>
+<p>Which song connects us the most?</p>
+<input type="text" placeholder="Hint: Channa Mereya / Kabira">
+<button onclick="nextPage('page2','page3')">Next 🤭</button>
+</div>
+
+<div class="card hidden" id="page3">
+<h1>One more 💗</h1>
+<p>What happens to me after talking to you?</p>
+<input type="text" placeholder="Hint: smile / blush">
+<button onclick="nextPage('page3','page4')">Next 🤭</button>
+</div>
+
+<div class="card hidden" id="page4">
+<h1>Final Question 💗</h1>
+<p>Will you be my girlfriend? 🤭💗</p>
+<button onclick="accept()">Yes 💗🤭</button>
+</div>
+
+<div class="card hidden" id="page5">
+<h1>Yayyy 🤭💗</h1>
+<p>
+You just made me the happiest person.  
+Thank you for choosing us 💗🤭
+</p>
+</div>
+
+<script>
+function nextPage(current, next) {
+    document.getElementById(current).classList.add("hidden");
+    document.getElementById(next).classList.remove("hidden");
+}
+
+function accept() {
+    document.getElementById("page4").classList.add("hidden");
+    document.getElementById("page5").classList.remove("hidden");
+}
+</script>
+
+</body>
+  </html>
